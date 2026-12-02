@@ -20,9 +20,9 @@ app = FastAPI(title="Task Manager API")
 app.include_router(users_router, prefix="/api/users", tags=["Users"])
 app.include_router(auth_router, prefix="/api/auth", tags=["Auth"])
 app.include_router(health_router, prefix="/api/health", tags=["Health"])
-app.include_router(tasks_router, prefix="/api/tasks", tags=["Tasks"]) # 👈 Подключение задач
+app.include_router(tasks_router, prefix="/api/tasks", tags=["Tasks"]) 
 
-#В самом конце можно добавить корневой эндпоинт
+#корневой эндпоинт
 @app.get("/")
 def root():
     return {"message": "API is running. Go to /docs"}
